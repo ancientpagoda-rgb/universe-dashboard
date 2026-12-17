@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T21:53:28.494Z",
+  "updatedAt": "2026-12-17T18:35:12.328Z",
   "exoplanets": {
-    "totalConfirmed": 6477,
-    "totalHosts": 4868,
+    "totalConfirmed": 6488,
+    "totalHosts": 4877,
     "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu",
     "byYear": [
       {
@@ -139,17 +139,17 @@
       },
       {
         "year": 2026,
-        "count": 388
+        "count": 399
       }
     ],
     "byMethod": [
       {
         "method": "Transit",
-        "count": 4800
+        "count": 4803
       },
       {
         "method": "Radial Velocity",
-        "count": 1206
+        "count": 1207
       },
       {
         "method": "Microlensing",
@@ -169,7 +169,7 @@
       },
       {
         "method": "Astrometry",
-        "count": 10
+        "count": 17
       },
       {
         "method": "Orbital Brightness Modulation",
